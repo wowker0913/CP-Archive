@@ -499,7 +499,7 @@ window.SITE_DATA = {
       date: "2026-10-31",
       title: "261031运动会汇总",
       summary: "黏在一起的两人",
-      source: "https://www.douban.com/group/topic/504178249/?_spm_id=MTU0NTU2MjU2&_i=35070479MFMgZ3"
+      source: "https://weibo.com/8308734934/RqUQBjAJU"
     },
     {
       id: "event-261101-live",
@@ -514,6 +514,13 @@ window.SITE_DATA = {
       title: "261115 Another Season",
       summary: "这个是覃妤千~",
       source: "https://www.bilibili.com/video/BV1E8sJ6DEyG?t=459.9&p=7"
+    },
+    {
+      id: "event-261121",
+      date: "2026-11-21",
+      title: "261121 Another Season广巡",
+      summary: "温柔要给对的人|公主抱",
+      source: "https://www.bilibili.com/video/BV11fy3zqEac?t=3.5&p=5"
     },
   ],
 
@@ -842,6 +849,14 @@ window.SITE_DATA = {
       source: "https://weibo.com/2689280541/Rr3GuowHJ",
       images: [
         { src: "images/timeline/wb-dy/wb261112.jpg", alt: "微博图片" }
+      ]
+    },{
+      id: "event-261120",
+      date: "2026-11-20",
+      title: "美美口袋房间",
+      summary: "拍猫的你",
+      images: [
+        { src: "images/timeline/kd/kd261120.jpg", alt: "口袋图片" }
       ]
     },
   ],
