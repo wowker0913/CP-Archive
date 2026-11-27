@@ -522,6 +522,27 @@ window.SITE_DATA = {
       summary: "温柔要给对的人|公主抱",
       source: "https://www.bilibili.com/video/BV11fy3zqEac?t=3.5&p=5"
     },
+    {
+      id: "event-261122",
+      date: "2026-11-22",
+      title: "SNH48 GROUP 女团水上运动会 EP01",
+      summary: "双人cut",
+      source: "https://weibo.com/8308734934/RsymuCuuB"
+    },
+    {
+      id: "event-261126",
+      date: "2026-11-26",
+      title: "SNH48 GROUP 女团水上运动会 花絮01",
+      summary: "双人cut",
+      source: "https://weibo.com/8308734934/RtbYkvvdT"
+    },
+    {
+      id: "event-261127",
+      date: "2026-11-27",
+      title: "SNH48 GROUP 女团水上运动会 花絮02",
+      summary: "双人cut",
+      source: "https://weibo.com/8308734934/Rtivpi4mh"
+    },
   ],
 
   // 带截图的事件，含同时有原博链接的微博／抖音。按日期从早到晚排列。
@@ -850,13 +871,24 @@ window.SITE_DATA = {
       images: [
         { src: "images/timeline/wb-dy/wb261112.jpg", alt: "微博图片" }
       ]
-    },{
+    },
+    {
       id: "event-261120",
       date: "2026-11-20",
       title: "美美口袋房间",
       summary: "拍猫的你",
       images: [
         { src: "images/timeline/kd/kd261120.jpg", alt: "口袋图片" }
+      ]
+    },
+    {
+      id: "event-261125",
+      date: "2026-11-25",
+      title: "欢乐谷一日游",
+      summary: "儿童项目|来都来了|奇怪的特效合照",
+      source: "https://weibo.com/8308734934/Rt51CzEcT",
+      images: [
+        { src: "images/timeline/wb-dy/wb261125.jpg", alt: "微博图片" }
       ]
     },
   ],
