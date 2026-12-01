@@ -523,6 +523,13 @@ window.SITE_DATA = {
       source: "https://www.bilibili.com/video/BV11fy3zqEac?t=3.5&p=5"
     },
     {
+      id: "event-261122-sum",
+      date: "2026-11-22",
+      title: "广巡相关物料汇总",
+      summary: "好甜蜜的广巡",
+      source: "https://weibo.com/8308734934/RtlKOpvz1"
+    },
+    {
       id: "event-261122",
       date: "2026-11-22",
       title: "SNH48 GROUP 女团水上运动会 EP01",
@@ -542,6 +549,27 @@ window.SITE_DATA = {
       title: "SNH48 GROUP 女团水上运动会 花絮02",
       summary: "双人cut",
       source: "https://weibo.com/8308734934/Rtivpi4mh"
+    },
+    {
+      id: "event-261128",
+      date: "2026-11-28",
+      title: "261128 Another Season",
+      summary: "十指相扣？！",
+      source: "https://www.bilibili.com/video/BV1do1TzjEp6?t=507.3&p=7"
+    },
+    {
+      id: "event-261129-sports",
+      date: "2026-11-29",
+      title: "SNH48 GROUP 女团水上运动会 EP02",
+      summary: "双人cut",
+      source: "https://weibo.com/8308734934/RtBSq2EU9"
+    },
+    {
+      id: "event-261129-live",
+      date: "2026-11-29",
+      title: "261129 Another Season",
+      summary: "有能妻妻",
+      source: "https://www.bilibili.com/video/BV1fd1CzXEDN?t=150.7&p=7"
     },
   ],
 
