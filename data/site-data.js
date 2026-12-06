@@ -571,6 +571,27 @@ window.SITE_DATA = {
       summary: "有能妻妻",
       source: "https://www.bilibili.com/video/BV1fd1CzXEDN?t=150.7&p=7"
     },
+    {
+      id: "event-261202",
+      date: "2026-12-02",
+      title: "261202 Another Season",
+      summary: "同期就是公司发的（）|谁更好看",
+      source: "https://www.bilibili.com/video/BV11rkezhETY?t=435.9&p=7"
+    },
+    {
+      id: "event-261203",
+      date: "2026-12-03",
+      title: "红蓝口袋连麦",
+      summary: "两口子太坏了！",
+      source: "https://www.bilibili.com/video/BV1g5kqz2E6r?t=0.0"
+    },
+    {
+      id: "event-261205",
+      date: "2026-12-05",
+      title: "SNH48 GROUP 女团水上运动会 EP03",
+      summary: "拔河有力气💪",
+      source: "https://weibo.com/8308734934/RuFSTEfMF"
+    },
   ],
 
   // 带截图的事件，含同时有原博链接的微博／抖音。按日期从早到晚排列。
@@ -917,6 +938,16 @@ window.SITE_DATA = {
       source: "https://weibo.com/8308734934/Rt51CzEcT",
       images: [
         { src: "images/timeline/wb-dy/wb261125.jpg", alt: "微博图片" }
+      ]
+    },
+    {
+      id: "event-261205-xhs",
+      date: "2026-12-05",
+      title: "官方小红书",
+      summary: "两位公主",
+      source: "https://xhslink.cn/o/tbOAHdcfSa",
+      images: [
+        { src: "images/timeline/wb-dy/wb261205.jpg", alt: "微博图片" }
       ]
     },
   ],
