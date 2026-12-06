@@ -586,8 +586,8 @@ window.SITE_DATA = {
       source: "https://www.bilibili.com/video/BV1g5kqz2E6r?t=0.0"
     },
     {
-      id: "event-261205",
-      date: "2026-12-05",
+      id: "event-261206",
+      date: "2026-12-06",
       title: "SNH48 GROUP 女团水上运动会 EP03",
       summary: "拔河有力气💪",
       source: "https://weibo.com/8308734934/RuFSTEfMF"
