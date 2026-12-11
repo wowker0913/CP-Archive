@@ -950,6 +950,26 @@ window.SITE_DATA = {
         { src: "images/timeline/wb-dy/wb261205.jpg", alt: "微博图片" }
       ]
     },
+    {
+      id: "event-261207",
+      date: "2026-12-07",
+      title: "yuki房间",
+      summary: "帽子~",
+      source: "https://weibo.com/8308734934/RuQGlpGWm",
+      images: [
+        { src: "images/timeline/kd/kd261207.jpg", alt: "口袋图片" }
+      ]
+    },
+    {
+      id: "event-261210",
+      date: "2026-12-10",
+      title: "美美微博",
+      summary: "我们~",
+      source: "https://weibo.com/8011162323/RviU39iWx",
+      images: [
+        { src: "images/timeline/wb-dy/wb261210.jpg", alt: "微博图片" }
+      ]
+    },
   ],
   // FANWORKS 所有内容在这里编辑，包括同人文、同人图、剪辑、延伸阅读和未分类。
   // 每条必填唯一 id、title、url；type 填上述分类，未填或不匹配时归入未分类。
