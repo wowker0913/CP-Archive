@@ -149,6 +149,7 @@
     const select = document.querySelector("#year-filter");
     const sortButtons = [...document.querySelectorAll(".timeline-sort [data-order]")];
     const yearsNav = document.querySelector("#timeline-years");
+    const status = document.querySelector("#timeline-status");
     let yearObserver;
     if (!root || !select) return;
     const events = [...data.timeline];
@@ -204,6 +205,7 @@
       };
       root.innerHTML = groups.length ? [...byYear].map(([year, entries]) => `<section class="timeline-year-group" id="timeline-year-${escapeHtml(year)}" data-year="${escapeHtml(year)}"><h2 class="timeline-year-heading">${escapeHtml(year === "undated" ? "未注明年份" : year)} <span>${entries.reduce((count, group) => count + group.events.length, 0)} 条事件</span></h2>${entries.map(renderGroup).join("")}</section>`).join("") : emptyState("时间线正在整理", order === "asc" ? "真实事件及原始来源整理完成后，将按时间正序出现在这里。" : "真实事件及原始来源整理完成后，将按时间倒序出现在这里。");
       yearsNav.innerHTML = [...byYear.keys()].map((year) => `<a href="#timeline-year-${escapeHtml(year)}" data-year="${escapeHtml(year)}">${escapeHtml(year === "undated" ? "其他" : year)}</a>`).join("");
+      if (status) status.textContent = `${items.length} 条事件，${year === "all" ? "全部年份" : `${year} 年`}，${order === "asc" ? "正序" : "倒序"}排列`;
       if (yearObserver) yearObserver.disconnect();
       if ("IntersectionObserver" in window) {
         yearObserver = new IntersectionObserver((entries) => {
