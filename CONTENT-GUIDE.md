@@ -32,11 +32,11 @@
 打开 `index.html`：
 
 - 左侧小字是 `.archive-name`：「kiyo米 · Archive」。它是杂志式站名。
-- 最大的一行在 `<h1 id="home-title">`：「覃柯蒙 × 龚晨美」。覃柯蒙用 `.name-blue`（深海蓝），龚晨美用 `.name-green`（深蕨绿），乘号用 `.pair-cross`；字号随文字栏宽度缩放，在手机和电脑上都保持一行。
-- 名字下面是一条约 120px 的蓝绿细线 `.hero-line`，引言和“进入档案”按钮依次排在下方。
+- 最大的一行在 `<h1 id="home-title">`：「覃柯蒙 × 龚晨美」。两人姓名共用 `--cp-text`，乘号 `.pair-cross` 用冰川蓝；字号随文字栏宽度缩放，在手机和电脑上都保持一行。
+- 名字下面是一条约 120px 的冰川蓝渐变细线 `.hero-line`，引言和“进入档案”按钮依次排在下方。
 - 引言在 `<blockquote>` 中，目前是「你在身边，在你身边。」。首页不再放「一处关于共同经历与被珍藏瞬间的档案。」。
-- “进入档案”是带蓝绿底边的 `.primary-link` 按钮，目标仍是 `archive.html`；文字和目标地址在 `index.html` 修改。
-- 右侧合影在 `.couple-frame`，文件是 `images/couple.jpg`。浅纸相框四边留白等宽，外圈和照片内侧各有一条从绿到蓝的细线；手机上移到文字下方。不要裁切或替换图片文件。
+- “进入档案”是带冰川蓝底边的 `.primary-link` 按钮，目标仍是 `archive.html`；文字和目标地址在 `index.html` 修改。
+- 右侧合影在 `.couple-frame`，文件是 `images/couple.jpg`。浅纸相框四边留白等宽，外圈和照片内侧各有一条冰川蓝细线；手机上移到文字下方。不要裁切或替换图片文件。
 - 合影边缘的「龚晨美」和「覃柯蒙」分别用 `.corner-gcm`、`.corner-qkm` 标记。单人照片 `images/qkm.jpg`、`images/gcm.jpg` 仍用于 Profile。
 
 注意：数据文件里的 `site.tagline` **目前没有被首页调用**；要换首页那句引言，请直接改 `index.html`。如果只是换个人页或总览照片，保持原文件名，替换 `images/qkm.jpg` 或 `images/gcm.jpg` 即可。合影单独更换时，替换 `images/couple.jpg`，或同步改 `index.html` 里的路径。
@@ -239,9 +239,10 @@ Moments 使用独立的相册版式：顶部为小标题，主体按年份展示
 
 统一视觉变量在 `style.css` 文件开头的 `:root` 中，并附有中文用途注释。常用调整点：
 
+- `--color-cp`：CP 应援色冰川蓝 `#A9D8E6`，用于装饰及选中底色；`--on-cp` 是该底色上的深色文字。普通纸面上的强调文字用 `--cp-text`。个人配色仅用于 Profile 卡片及详情。
 - `--color-qkm` / `--color-qkm-deep` / `--color-qkm-soft`：覃柯蒙的海蓝、深色文字、浅色装饰。
 - `--color-gcm` / `--color-gcm-deep` / `--color-gcm-soft`：龚晨美的蕨绿、深色文字、浅色装饰。
-- `--color-paper` / `--color-paper-deep`：暖纸背景与次级表面。
+- `--color-paper` / `--color-paper-deep`：冰蓝纸面背景与次级表面。
 - `--font-display` / `--font-body`：标题衬线体与中文正文系统字体。
 - `--text-title` / `--text-hero`：内页大标题和首页双人姓名的字号。首页站名「kiyo米 · Archive」是小字，不使用这两个字号。
 - `--space-1` 至 `--space-7`：统一页面留白。

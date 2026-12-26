@@ -144,8 +144,8 @@ window.SITE_DATA = {
       source: "https://www.bilibili.com/video/BV1XybjztEQ6?t=1810.4&p=2"
     },
     {
-      id: "event-250705-live",
-      date: "2025-07-05",
+      id: "event-250707-live",
+      date: "2025-07-07",
       title: "龚晨美直播",
       summary: "希望你以后被很多很多幸运包围",
       source: "https://www.bilibili.com/video/BV1ffb76oECY?t=0.0"
