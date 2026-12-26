@@ -592,6 +592,27 @@ window.SITE_DATA = {
       summary: "拔河有力气💪",
       source: "https://weibo.com/8308734934/RuFSTEfMF"
     },
+    {
+      id: "event-261224",
+      date: "2026-12-24",
+      title: "261224 Another Season",
+      summary: "沉溺！",
+      source: "https://www.bilibili.com/video/BV1ytStzhEDt?t=1027.6&p=3"
+    },
+    {
+      id: "event-261225-live",
+      date: "2026-12-25",
+      title: "圣诞小综艺",
+      summary: "黏在一起~",
+      source: "https://weibo.com/8308734934/RxClcvfLF"
+    },
+    {
+      id: "event-261225-pocket",
+      date: "2026-12-25",
+      title: "口袋直播",
+      summary: "美美re可萌re老康rekiyo米 ",
+      source: "https://www.bilibili.com/video/BV1deSgzYE8E?t=0.0"
+    },
   ],
 
   // 带截图的事件，含同时有原博链接的微博／抖音。按日期从早到晚排列。
@@ -970,6 +991,16 @@ window.SITE_DATA = {
         { src: "images/timeline/wb-dy/wb261210.jpg", thumb: "images/timeline/thumbs/wb-dy/wb261210.webp", alt: "微博图片" }
       ]
     },
+    {
+      id: "event-261220",
+      date: "2026-12-20",
+      title: "队友微博",
+      summary: "宝宝巴4",
+      source: "https://weibo.com/7948477232/RwQHn2Nd2",
+      images: [
+        { src: "images/timeline/wb-dy/wb261220.jpg", thumb: "images/timeline/thumbs/wb-dy/wb261220.webp", alt: "微博图片" }
+      ]
+    },
   ],
   // FANWORKS 所有内容在这里编辑，包括同人文、同人图、剪辑、延伸阅读和未分类。
   // 每条必填唯一 id、title、url；type 填上述分类，未填或不匹配时归入未分类。
@@ -1046,6 +1077,22 @@ window.SITE_DATA = {
     title: "怨",
     date: "2026-09-25",
     url: "https://jsgang.lofter.com/post/aff613f3_34ed72ddd?incantation=rzltG6eoNavk"
+  },
+  {
+    id: "reading-11",
+    type: "延伸阅读",
+    platform: "微博",
+    title: "补档大礼包",
+    date: "2026",
+    url: "https://weibo.com/8308734934/Rw792B9k7"
+  },
+  {
+    id: "reading-12",
+    type: "延伸阅读",
+    platform: "豆瓣",
+    title: "2026豆瓣补档大礼包",
+    date: "2026",
+    url: "https://www.douban.com/group/topic/509232370/?_spm_id=MjAwNzg2OTEx&dt_platform=wechat_friends&dt_dapp=1&_i=8263122zykRemh"
   },
  ],
   moments: [
