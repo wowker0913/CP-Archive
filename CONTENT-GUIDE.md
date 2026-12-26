@@ -185,7 +185,7 @@
 
 豆瓣或微博整理帖同样添加到 `fanWorks`，将 `type` 填为 `"延伸阅读"` 即可。事件的原始来源仍填在对应 `timelineLinks` 或 `timelineImages` 条目里。
 
-列表按日期从新到旧排列，没有日期的排在最后；所有外链在新标签页打开。分类顺序固定为：全部、同人文、同人图、剪辑、延伸阅读、未分类。只有所选分类没有内容时才显示空状态。`fanworks.html#reading` 会选中延伸阅读并定位到分类列表；切换到其他分类会清除该锚点。旧的 `timeline.html#timeline-posts` 入口继续跳转到这里，Timeline 不再重复展示帖子。Archive 的延伸阅读入口也从 `fanWorks` 自动生成。
+列表按分类顺序排列，同一分类内按日期从新到旧排列，没有日期的排在最后；所有外链在新标签页打开。分类顺序固定为：全部、剪辑、延伸阅读、同人文、同人图、未分类。只有所选分类没有内容时才显示空状态。`fanworks.html#reading` 会选中延伸阅读并定位到分类列表；切换到其他分类会清除该锚点。旧的 `timeline.html#timeline-posts` 入口继续跳转到这里，Timeline 不再重复展示帖子。Archive 的延伸阅读入口也从 `fanWorks` 自动生成。
 
 ## Moments
 

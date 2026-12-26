@@ -254,8 +254,10 @@
     const emptyRoot = document.querySelector("#fanworks-empty");
     const search = document.querySelector("#fanworks-search");
     const works = Array.isArray(data.fanWorks) ? data.fanWorks.filter((work) => work && work.id && work.title && /^https?:\/\//i.test(work.url || "")) : [];
-    const types = ["同人文", "同人图", "剪辑", "延伸阅读", "未分类"];
-    const items = works.map((work) => ({ ...work, category: types.includes(work.type) ? work.type : "未分类" })).sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+    const types = ["剪辑", "延伸阅读", "同人文", "同人图", "未分类"];
+    const items = works.map((work) => ({ ...work, category: types.includes(work.type) ? work.type : "未分类" })).sort((a, b) =>
+      types.indexOf(a.category) - types.indexOf(b.category) || (b.date || "").localeCompare(a.date || "")
+    );
     let selectedType = location.hash === "#reading" ? "延伸阅读" : "__all__";
     const badgeLabels = { "同人文": "文", "同人图": "图", "剪辑": "剪", "延伸阅读": "读", "未分类": "其他" };
     typeRoot.innerHTML = [["__all__", "全部"], ...types.map((type) => [type, type])].map(([value, label]) => `<button type="button" data-value="${escapeHtml(value)}" aria-controls="fanworks-list" aria-pressed="false">${escapeHtml(label)} <span class="fanworks-filter-count">${value === "__all__" ? items.length : items.filter((item) => item.category === value).length}</span></button>`).join("");
